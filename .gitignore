@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.zip
+/CHANGES.md
+/TEST_REPORT.md
+/docs/BUILD_GUIDE.md
+/docs/SPEC.md
+/samples/*.json
+/samples/RESULTS.md
